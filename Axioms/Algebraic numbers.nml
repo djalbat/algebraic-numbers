@@ -1,0 +1,7 @@
+Variable u:𝔸 provisionally
+
+Axiom (AlgebraicNumberInstantiation)
+  Suppose
+    @isTermAlgebraicNumber(u)
+  Then
+    u:𝔸
