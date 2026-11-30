@@ -1,10 +1,10 @@
-import isArgumentTermNaturalNumber from "polynomials";
+import isArgumentTermDecimalNaturalNumber from "polynomials";
 
 Boolean isTermAlgebraicNumber(Node termNode, Node indeterminateTermNode) {
   { List<Node> childNodes } = termNode;
 
   Boolean termAlgebraicNumber = apply(childNodes, [
-    isArgumentTermNaturalNumber,            
+    isArgumentTermDecimalNaturalNumber,            
     isOrdinalSuffix,                        
     isRootWord,                             
     isOfWord,                               

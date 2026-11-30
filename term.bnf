@@ -1,4 +1,4 @@
 
 
-                               term  ::=  argument<NO_WHITESPACE>( "𝘴𝘵" | "𝘯𝘥" | "𝘳𝘥" | "𝘵𝘩" ) "𝘳𝘰𝘰𝘵" "𝘰𝘧" argument  ;
+                               term  ::=  argument<NO_WHITESPACE>( "𝘴𝘵" | "𝘯𝘥" | "𝘳𝘥" | "𝘵𝘩" ) "𝘳𝘰𝘰𝘵" "𝘰𝘧" ` argument  ;
 
