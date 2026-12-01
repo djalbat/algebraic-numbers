@@ -3,6 +3,6 @@
   "repository": "https://github.com/djalbat/algebraic-numbers",
   "dependencies": {
     "numbers": "0.0",
-    "polynomials": "1.0"
+    "polynomials": "0.0"
   }
 }
