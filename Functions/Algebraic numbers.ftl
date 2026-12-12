@@ -1,41 +1,18 @@
-import isArgumentTermDecimalNaturalNumber from "polynomials";
+import isArgumentTermIntegerPolynomial from "polynomials";
 
 Boolean isTermAlgebraicNumber(Node termNode, Node indeterminateTermNode) {
   { List<Node> childNodes } = termNode;
 
   Boolean termAlgebraicNumber = apply(childNodes, [
-    isArgumentTermDecimalNaturalNumber,            
+    isArgumentTermDecimalNaturalNumber,         
+    isNoWhitespace,   
     isOrdinalSuffix,                        
     isRootWord,                             
     isOfWord,                               
-    isArgumentTermMinimalIntegerPolynomial  
+    isArgumentTermIntegerPolynomial  
   ], indeterminateTermNode);
 
   return termAlgebraicNumber;
-}
-
-Boolean isTermMinimalIntegerPolynomial(Node termNode, Node indeterminateTermNode) {
-  Boolean termMinimalIntegerPolynomial = false;
-
-  return termMinimalIntegerPolynomial;
-}
-
-Boolean isArgumentTermMinimalIntegerPolynomial(Node argumentNode, Node indeterminateTermNode) {
-  Node termNode = nodeQuery(argumentNode, "/argument/term!");
-
-  Boolean isArgumentTermMinimalIntegerPolynomial = 
-
-    if (termNode != null) {
-      Boolean termMinimalIntegerPolynomial = isTermMinimalIntegerPolynomial(termNode, indeterminateTermNode);
-
-      return termMinimalIntegerPolynomial;
-    }
-
-    else
-      false
-  ;
-
-  return isArgumentTermMinimalIntegerPolynomial;
 }
 
 Boolean isOrdinalSuffix(Node node, Node indeterminateTermNode) {
